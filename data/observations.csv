@@ -82,7 +82,7 @@ id,timestamp,wait_reason,location,perceived_wait_sec,coping_action,frustration_l
 81,2026-10-16 19:02,Waiting for rice to cook,Kitchen,900,TikTok,1
 82,2026-10-16 19:12,Waiting for oven timer,Kitchen,240,TikTok,1
 83,2026-10-16 19:42,Waiting for kettle to boil,Kitchen,180,TikTok,1
-84,2026-10-16 20:19,Waiting for pizza order to arrive,Home,1500,TikTok,3
+84,2026-10-16 20:19,Waiting for pizza order to arrive,Home,1500,TikTok,5
 85,2026-10-16 20:34,Waiting for Discord screen share stream to buffer,Home,40,Talked to friends,2
 86,2026-10-16 20:58,Waiting for game queue after decline,Home,190,Talked to friends,3
 87,2026-10-16 21:08,Waiting for party leader to queue up,Home,120,Talked to friends,2
